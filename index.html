@@ -19,9 +19,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
 
-    <!-- Leaflet Interactive Map CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/hello%20chaap%20logo.png">
 
@@ -193,16 +190,13 @@
                     <!-- Brand Story Card -->
                     <div class="about-story-card reveal-left">
                         <div class="brand-tag">Hello Chaaps by Lifestyle Naturals</div>
-                        <h3>Street-Food Soul.<br>High-Protein Fuel.</h3>
+                        <h3>From a Jaipur Mistake<br>to Bangalore’s Best Chaap.</h3>
                         <p class="story-lead">
-                            Based in Bengaluru, <strong>Hello Chaaps by Lifestyle Naturals</strong> brings bold North Indian tandoor flavors together with plant-based, high-protein soya chaap and paneer creations.
+                            In an eternal quest to find a vegetarian option that actually felt like meat, our founder—a lifelong street food lover—explored alternatives in places as far as China.
                         </p>
-                        <div class="placeholder-callout">
-                            <span class="placeholder-badge">Founder Story Placeholder</span>
-                            <p>
-                                [Placeholder: Share your story of how Lifestyle Naturals started Hello Chaaps, your kitchen philosophy, and what inspired your signature marinades and coastal-meets-North-Indian twists.]
-                            </p>
-                        </div>
+                        <p class="story-body">
+                            Then one uneventful day, during a vacation in Jaipur, he ordered Soya Chaap after mistaking it for "Soya Chaat." It was love at first bite. After years of research and development, learning from experts in Delhi, and perfecting our own recipes, we started selling Bangalore’s best chaap. Try us out!
+                        </p>
                         <div class="about-highlights">
                             <div class="highlight-pill">🔥 Open-Flame Grilled</div>
                             <div class="highlight-pill">💪 Up to 38g Protein</div>
@@ -217,21 +211,17 @@
                                 <span class="map-status"><span class="pulse-dot green"></span> Serving Bengaluru</span>
                                 <h4>Find Our Kitchen</h4>
                             </div>
-                            <button type="button" class="btn-recenter" id="recenter-map-btn" title="Recenter map on Hello Chaaps">
-                                🎯 Recenter
-                            </button>
                         </div>
 
-                        <!-- Interactive Quick-Jump Neighborhood Chips -->
-                        <div class="map-landmarks" role="group" aria-label="Explore nearby Bengaluru areas">
-                            <button type="button" class="landmark-chip active" data-lat="12.8936" data-lng="77.6510" data-zoom="15" data-label="Hello Chaaps Kitchen (Vinayaka Layout)">📍 Our Kitchen</button>
-                            <button type="button" class="landmark-chip" data-lat="12.9121" data-lng="77.6446" data-zoom="14" data-label="HSR Layout">HSR Layout</button>
-                            <button type="button" class="landmark-chip" data-lat="12.8907" data-lng="77.6410" data-zoom="15" data-label="Kudlu Gate">Kudlu Gate</button>
-                            <button type="button" class="landmark-chip" data-lat="12.9012" data-lng="77.6615" data-zoom="14" data-label="Harlur">Harlur</button>
-                            <button type="button" class="landmark-chip" data-lat="12.9085" data-lng="77.6745" data-zoom="14" data-label="Kasavanahalli">Kasavanahalli</button>
+                        <div class="interactive-map-wrap">
+                            <iframe
+                                title="Hello Chaaps by Lifestyle Naturals Location Map"
+                                src="https://maps.google.com/maps?q=Hello+Chaaps+By+Lifestyle+Naturals+HSR+Bangalore&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
                         </div>
-
-                        <div id="about-interactive-map" class="interactive-map" aria-label="Interactive map showing Hello Chaaps location in Bengaluru"></div>
 
                         <div class="map-card-footer">
                             <div class="map-address">
@@ -537,9 +527,8 @@
                             170, Vinayaka Layout, Silver County Road,<br>HSR Extension / Kudlu, Bengaluru 560102
                         </a>
                     </li>
-                    <li><button type="button" class="footer-link-btn" data-placeholder-action="contact">Contact Us (Placeholder)</button></li>
-                    <li><button type="button" class="footer-link-btn" data-placeholder-action="franchise">Franchise Inquiry (Placeholder)</button></li>
-                    <li><button type="button" class="footer-link-btn" data-placeholder-action="instagram">Instagram (Placeholder)</button></li>
+                    <li><a href="tel:+919740184602">📞 +91 97401 84602</a></li>
+                    <li><a href="https://www.instagram.com/hello_chaaps/" target="_blank" rel="noopener">Instagram (@hello_chaaps) ↗</a></li>
                 </ul>
             </div>
         </div>
@@ -620,8 +609,6 @@
         </div>
     </div>
 
-    <!-- Leaflet Interactive Map JS -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
     <script src="script.js"></script>
 </body>
 </html>
