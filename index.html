@@ -190,12 +190,12 @@
                     <!-- Brand Story Card -->
                     <div class="about-story-card reveal-left">
                         <div class="brand-tag">Hello Chaaps by Lifestyle Naturals</div>
-                        <h3>From a Jaipur Mistake<br>to Bangalore’s Best Chaap.</h3>
+                        <h3>From a Reading Mistake<br>to Bangalore’s Best Chaap.</h3>
                         <p class="story-lead">
                             In an eternal quest to find a vegetarian option that actually felt like meat, our founder, a lifelong street food lover explored alternatives in places as far as China.
                         </p>
                         <p class="story-body">
-                            Then one uneventful day, during a vacation in Jaipur, he ordered Soya Chaap after mistaking it for "Soya Chaat." It was love at first bite. After years of research and development, learning from experts in Delhi, and perfecting our own recipes, we started selling Bangalore’s best chaap. Try us out!
+                            Then one uneventful day, during a vacation, he ordered Soya Chaap after mistaking it for "Soya Chaat." It was love at first bite. After years of research and development, learning from experts in Delhi, and perfecting our own recipes, we started selling Bangalore’s best chaap. Try us out!
                         </p>
                         <div class="about-highlights">
                             <div class="highlight-pill">🔥 Open-Flame Grilled</div>
@@ -329,13 +329,14 @@
                 <div class="quick-menu-explorer reveal-up">
                     <div class="quick-menu-top">
                         <h3>Explore All Categories</h3>
-                        <button type="button" class="btn btn-primary" id="open-menu-modal">View Full Menu Popup</button>
                     </div>
                     <div class="category-tabs" role="tablist" aria-label="Menu categories">
                         <button type="button" class="cat-tab active" data-cat="bbq-chaap" role="tab" aria-selected="true">BBQ Soya Chaap (8 Pcs)</button>
                         <button type="button" class="cat-tab" data-cat="chinese-chaap" role="tab" aria-selected="false">Chinese Chaap (8 Pcs)</button>
                         <button type="button" class="cat-tab" data-cat="paneer" role="tab" aria-selected="false">BBQ Paneer (6 Pcs)</button>
-                        <button type="button" class="cat-tab" data-cat="rolls-specials" role="tab" aria-selected="false">Rolls, Biryani &amp; Combos</button>
+                        <button type="button" class="cat-tab" data-cat="rolls-biryani" role="tab" aria-selected="false">Rolls &amp; Biryani</button>
+                        <button type="button" class="cat-tab" data-cat="combos-meals" role="tab" aria-selected="false">Combos &amp; Meals</button>
+                        <button type="button" class="cat-tab" data-cat="sides-drinks" role="tab" aria-selected="false">Breads &amp; Drinks</button>
                     </div>
                     <div class="quick-menu-list" id="quick-menu-list">
                         <!-- Populated dynamically from the verified menu in script.js -->
@@ -539,75 +540,12 @@
 
     <!-- Sticky Mobile Bottom Action Bar (Phones Only) -->
     <div class="mobile-sticky-bar" id="mobile-sticky-bar">
-        <button type="button" class="sticky-btn sticky-menu" id="mobile-open-menu">📋 Full Menu</button>
+        <a href="#menu" class="sticky-btn sticky-menu">📋 Menu</a>
         <a href="#locations" class="sticky-btn sticky-order">🔥 Order Now</a>
     </div>
 
     <!-- Placeholder Action Toast -->
     <div class="toast-notice" id="toast-notice" role="status" aria-live="polite"></div>
-
-    <!-- Full Menu Modal -->
-    <div id="full-menu-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <div class="modal-content">
-            <button type="button" class="close-modal" id="close-menu-modal" aria-label="Close menu modal">&times;</button>
-            <h2 id="modal-title" class="section-title" style="font-size: 1.9rem; margin-bottom: 1rem;">Full Menu</h2>
-            <div class="modal-menu-list">
-                <h3>BBQ Grilled Soya Chaaps (8 Pcs)</h3>
-                <ul>
-                    <li><strong>Achari Soya Chaap</strong>: Tangy, pickle-spiced chaap, high in protein, ideal for spice lovers. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Afghani Soya Chaap</strong>: Afghani-style creamy chaap, high in protein, mild yet flavorful. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Chatpata Masala Soya Chaap</strong>: Spicy, tangy, and high in protein, grilled with bold Indian spices. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Hariyali Soya Chaap</strong>: Fresh mint-coriander marinated chaap, high in protein and flavor-packed. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Lasuni (Butter Garlic) Soya Chaap</strong>: Buttery garlic-flavored chaap, high in protein, perfect for garlic lovers. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Malai Kali Mirch Soya Chaap</strong>: Rich, creamy, black pepper-infused chaap, high in protein, for a bold flavor kick. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Malai Soya Chaap</strong>: Creamy, buttery chaap, high in protein, offering a melt-in-mouth experience. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Signature Ghee Roast Soya Chaap (Must Try)</strong>: Chaaps slow-roasted in desi ghee, high in protein, rich in authentic flavors. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Tandoori Soya Chaap (Best Seller)</strong>: Smoky, tandoori-spiced chaap, high in protein, perfect for kebab lovers. <span class="protein-inline">(38g Protein)</span></li>
-                </ul>
-
-                <h3>Chinese Soya Chaaps (8 Pcs)</h3>
-                <ul>
-                    <li><strong>Chilli Soya Chaap</strong>: Fiery and flavorful, tossed in spicy chilli sauce along with green bell pepper. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Manchurian Soya Chaap</strong>: Umami rich, flavorful and tangy, soaked in rich Manchurian sauce, healthy and high in protein. <span class="protein-inline">(38g Protein)</span></li>
-                    <li><strong>Pepper Dry Soya Chaap</strong>: Spicy and aromatic, stir-fried with crushed black pepper, healthy and high in protein. <span class="protein-inline">(38g Protein)</span></li>
-                </ul>
-
-                <h3>BBQ Grilled Paneer (6 Pcs)</h3>
-                <ul>
-                    <li><strong>Achari Paneer</strong>: Zesty and tangy paneer infused with pickled spices, rich in protein and bold.</li>
-                    <li><strong>Afghani Paneer</strong>: Afghani-style creamy paneer with mild spices, protein-packed and luxuriously rich in taste.</li>
-                    <li><strong>Chatpata Masala Paneer</strong>: Spicy and tangy paneer grilled to perfection, rich in protein and full of zing.</li>
-                    <li><strong>Hariyali Paneer</strong>: Soft paneer marinated in fresh mint-coriander paste, high in protein and fresh herbs.</li>
-                    <li><strong>Lasuni (Butter Garlic) Paneer</strong>: Soft paneer tossed in buttery garlic sauce, high in protein and rich in flavor.</li>
-                    <li><strong>Malai Kali Mirch Paneer</strong>: Creamy paneer with a punch of black pepper, protein-rich and bold.</li>
-                    <li><strong>Malai Paneer</strong>: Creamy and velvety paneer with a buttery texture, high in protein and melt-in-mouth.</li>
-                    <li><strong>Tandoori Paneer</strong>: Smoky and charred tandoori-spiced paneer, protein-packed and perfect for kebab lovers.</li>
-                </ul>
-
-                <h3>Grilled Rolls (Serves 1)</h3>
-                <ul>
-                    <li><strong>Malai Soya Chaap Roll</strong>: Creamy and rich, grilled high-protein Malai Soya Chaap paired with fresh onions. <span class="protein-inline">(19g Protein)</span></li>
-                    <li><strong>Tandoori Soya Chaap Roll</strong>: Smoky and flavorful, wrapped in soft Rumali Roti with tandoori-spiced high-protein Soya Chaap. <span class="protein-inline">(19g Protein)</span></li>
-                </ul>
-
-                <h3>Indian Breads</h3>
-                <ul>
-                    <li><strong>Rumali Roti</strong>: Soft, thin, and hand-tossed flatbread, perfect for pairing with grills.</li>
-                </ul>
-
-                <h3>House Specials (Must Try)</h3>
-                <ul>
-                    <li><strong>Hyderabadi Soya Chaap Biryani</strong>: Best Seller, Hyderabadi Soya Chaap Biryani, authentic recipe. <span class="protein-inline">(25.33g Protein)</span></li>
-                    <li><strong>Paneer Stuffed Soya Chaap (6 Pcs)</strong>: Aromatic blend of selected spices matched with paneer &amp; cheese filling, stuffed in jumbo chaap. <span class="protein-inline">(38g Protein)</span></li>
-                </ul>
-
-                <h3>Combos (Serves 1)</h3>
-                <ul>
-                    <li><strong>2 Rumali Roti &amp; Signature Soya Chaap Ghee Roast</strong>: Soft, thin Rumali Roti paired with rich, aromatic high-protein ghee-roasted Soya Chaap. <span class="protein-inline">(38g Protein)</span></li>
-                </ul>
-            </div>
-        </div>
-    </div>
 
     <script src="script.js"></script>
 </body>

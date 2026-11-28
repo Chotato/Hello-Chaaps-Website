@@ -1444,68 +1444,6 @@ footer {
   transform: none;
 }
 
-/* =========================================================
-   Modal
-   ========================================================= */
-.modal-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(94, 13, 39, 0.85);
-  backdrop-filter: blur(6px);
-  z-index: 1100;
-  justify-content: center;
-  align-items: center;
-  padding: 1rem;
-}
-
-.modal-overlay.active {
-  display: flex;
-}
-
-.modal-content {
-  background: var(--primary);
-  border: 1.5px solid var(--accent);
-  border-radius: var(--radius-md);
-  width: 100%;
-  max-width: 640px;
-  max-height: 85vh;
-  overflow-y: auto;
-  position: relative;
-  padding: 2rem 1.5rem;
-}
-
-.close-modal {
-  position: absolute;
-  top: 0.85rem;
-  right: 1rem;
-  width: 40px;
-  height: 40px;
-  background: rgba(137, 21, 58, 0.1);
-  border: none;
-  border-radius: 50%;
-  font-size: 1.5rem;
-  color: var(--secondary);
-  cursor: pointer;
-}
-
-.modal-menu-list h3 {
-  color: var(--accent);
-  margin-top: 1.4rem;
-  margin-bottom: 0.6rem;
-  border-bottom: 1px solid rgba(137, 21, 58, 0.16);
-  padding-bottom: 0.4rem;
-}
-
-.modal-menu-list li {
-  margin-bottom: 0.85rem;
-  font-size: 0.94rem;
-  color: var(--text-dark);
-}
-
-.protein-inline {
-  color: var(--accent);
-  font-weight: 700;
 }
 
 /* =========================================================

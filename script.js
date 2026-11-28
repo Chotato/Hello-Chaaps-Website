@@ -105,38 +105,46 @@ document.addEventListener('DOMContentLoaded', () => {
     // ---------------------------------------------------------
     const menuData = {
         'bbq-chaap': [
-            { name: 'Signature Ghee Roast Soya Chaap', protein: '38g Protein', desc: 'Chaaps slow-roasted in desi ghee, rich in authentic flavors. (Must Try)' },
-            { name: 'Tandoori Soya Chaap', protein: '38g Protein', desc: 'Smoky, tandoori-spiced chaap, ideal for kebab lovers. (Best Seller)' },
-            { name: 'Malai Soya Chaap', protein: '38g Protein', desc: 'Creamy, buttery chaap offering a melt-in-mouth experience.' },
-            { name: 'Malai Kali Mirch Soya Chaap', protein: '38g Protein', desc: 'Rich, creamy, black pepper-infused chaap for a bold flavor kick.' },
-            { name: 'Lasuni (Butter Garlic) Soya Chaap', protein: '38g Protein', desc: 'Buttery garlic-flavored chaap, perfect for garlic lovers.' },
-            { name: 'Afghani Soya Chaap', protein: '38g Protein', desc: 'Afghani-style creamy chaap, mild yet deeply flavorful.' },
-            { name: 'Achari Soya Chaap', protein: '38g Protein', desc: 'Tangy, pickle-spiced chaap, ideal for spice lovers.' },
-            { name: 'Chatpata Masala Soya Chaap', protein: '38g Protein', desc: 'Spicy, tangy chaap grilled with bold Indian spices.' },
-            { name: 'Hariyali Soya Chaap', protein: '38g Protein', desc: 'Fresh mint-coriander marinated chaap, flavor-packed.' }
+            { name: 'Signature Ghee Roast Soya Chaap', protein: '38g Protein', desc: 'Chaaps slow-roasted in rich desi ghee, authentic spices. High in protein. (Must Try)' },
+            { name: 'Tandoori Soya Chaap', protein: '38g Protein', desc: 'Smoky, charred tandoori-spiced chaap. Classic favorite for kebab lovers. (Best Seller)' },
+            { name: 'Malai Soya Chaap', protein: '38g Protein', desc: 'Creamy, buttery chaap offering a melt-in-mouth indulgence.' },
+            { name: 'Malai Kali Mirch Soya Chaap', protein: '38g Protein', desc: 'Rich, velvety cream infused with a bold black pepper punch.' },
+            { name: 'Lasuni (Butter Garlic) Soya Chaap', protein: '38g Protein', desc: 'Buttery garlic-infused chaap grilled to perfection. Irresistible aroma.' },
+            { name: 'Afghani Soya Chaap', protein: '38g Protein', desc: 'Afghani-style creamy marinade with mild spices, lush and flavorful.' },
+            { name: 'Achari Soya Chaap', protein: '38g Protein', desc: 'Tangy, pickle-spiced chaap marinated in bold North Indian spices.' },
+            { name: 'Chatpata Masala Soya Chaap', protein: '38g Protein', desc: 'Spicy, tangy, charred with zesty roasted masala.' },
+            { name: 'Hariyali Soya Chaap', protein: '38g Protein', desc: 'Fresh mint, coriander, and green chilli marinade, earthy and vibrant.' }
         ],
         'chinese-chaap': [
-            { name: 'Chilli Soya Chaap', protein: '38g Protein', desc: 'Fiery and flavorful, tossed in spicy chilli sauce with green bell pepper.' },
-            { name: 'Manchurian Soya Chaap', protein: '38g Protein', desc: 'Umami-rich, tangy, soaked in rich Manchurian sauce.' },
-            { name: 'Pepper Dry Soya Chaap', protein: '38g Protein', desc: 'Spicy and aromatic, stir-fried with crushed black pepper.' }
+            { name: 'Chilli Soya Chaap', protein: '38g Protein', desc: 'Fiery and flavorful, tossed in spicy chilli sauce with crunchy green bell peppers.' },
+            { name: 'Manchurian Soya Chaap', protein: '38g Protein', desc: 'Umami-rich, savory and tangy, soaked in rich Indo-Chinese Manchurian sauce.' },
+            { name: 'Pepper Dry Soya Chaap', protein: '38g Protein', desc: 'Spicy and aromatic, wok-tossed with freshly crushed black pepper and onions.' }
         ],
         'paneer': [
-            { name: 'Tandoori Paneer', protein: '6 Pcs', desc: 'Smoky and charred tandoori-spiced paneer, protein-packed.' },
-            { name: 'Malai Paneer', protein: '6 Pcs', desc: 'Creamy and velvety paneer with a buttery texture.' },
-            { name: 'Malai Kali Mirch Paneer', protein: '6 Pcs', desc: 'Creamy paneer with a bold punch of black pepper.' },
-            { name: 'Lasuni (Butter Garlic) Paneer', protein: '6 Pcs', desc: 'Soft paneer tossed in buttery garlic sauce.' },
-            { name: 'Afghani Paneer', protein: '6 Pcs', desc: 'Afghani-style creamy paneer with mild spices.' },
-            { name: 'Achari Paneer', protein: '6 Pcs', desc: 'Zesty and tangy paneer infused with pickled spices.' },
-            { name: 'Hariyali Paneer', protein: '6 Pcs', desc: 'Soft paneer marinated in fresh mint-coriander paste.' },
-            { name: 'Chatpata Masala Paneer', protein: '6 Pcs', desc: 'Spicy and tangy paneer grilled to perfection.' }
+            { name: 'Afghani Paneer', protein: '6 Pcs', desc: 'Afghani-style creamy paneer with mild spices, protein-packed and luxuriously rich.' },
+            { name: 'Achari Paneer', protein: '6 Pcs', desc: 'Zesty and tangy soft paneer infused with pickled spices and charred edges.' },
+            { name: 'Chatpata Masala Paneer', protein: '6 Pcs', desc: 'Spicy and tangy paneer grilled to perfection with bold street spices.' },
+            { name: 'Hariyali Paneer', protein: '6 Pcs', desc: 'Soft cottage cheese marinated in fresh mint-coriander paste and grilled.' },
+            { name: 'Lasuni (Butter Garlic) Paneer', protein: '6 Pcs', desc: 'Soft paneer tossed in luscious buttery garlic sauce.' },
+            { name: 'Malai Kali Mirch Paneer', protein: '6 Pcs', desc: 'Creamy paneer spiced with crushed black peppercorns.' },
+            { name: 'Malai Paneer', protein: '6 Pcs', desc: 'Creamy, velvety paneer with a melt-in-mouth buttery texture.' },
+            { name: 'Tandoori Paneer', protein: '6 Pcs', desc: 'Smoky, charred tandoori-spiced paneer cubes, rich in protein.' }
         ],
-        'rolls-specials': [
-            { name: 'Hyderabadi Soya Chaap Biryani', protein: '25.33g Protein', desc: 'Best Seller — authentic Hyderabadi soya chaap biryani.' },
-            { name: 'Paneer Stuffed Soya Chaap (6 Pcs)', protein: '38g Protein', desc: 'Jumbo chaap stuffed with spiced paneer & cheese filling.' },
-            { name: '2 Rumali Roti & Ghee Roast Chaap', protein: '38g Protein', desc: 'Soft thin Rumali Roti paired with signature ghee-roasted chaap.' },
-            { name: 'Tandoori Soya Chaap Roll', protein: '19g Protein', desc: 'Smoky tandoori soya chaap wrapped in soft Rumali Roti.' },
-            { name: 'Malai Soya Chaap Roll', protein: '19g Protein', desc: 'Creamy grilled Malai soya chaap paired with fresh onions.' },
-            { name: 'Rumali Roti', protein: 'Bread', desc: 'Soft, thin, hand-tossed flatbread for pairing with grills.' }
+        'rolls-biryani': [
+            { name: 'Hyderabadi Soya Chaap Biryani', protein: '25.33g Protein', desc: 'Authentic slow-cooked handi recipe with long-grain basmati and marinated chaap. (Best Seller)' },
+            { name: 'Paneer Stuffed Soya Chaap (6 Pcs)', protein: '38g Protein', desc: 'Aromatic selected spices matched with paneer & cheese filling, stuffed in jumbo chaap.' },
+            { name: 'Tandoori Soya Chaap Roll', protein: '19g Protein', desc: 'Smoky tandoori chaap wrapped in soft hand-tossed Rumali Roti with onions and chutney.' },
+            { name: 'Malai Soya Chaap Roll', protein: '19g Protein', desc: 'Creamy, rich grilled Malai chaap paired with fresh onions & capsicum in Rumali Roti.' }
+        ],
+        'combos-meals': [
+            { name: '2 Rumali Roti & Signature Ghee Roast Chaap', protein: '38g Protein', desc: 'Soft, thin Rumali Roti paired with rich, aromatic high-protein ghee-roasted chaap.' },
+            { name: 'Tandoori Chaap Meal Box', protein: 'Complete Meal', desc: 'Charred tandoori chaap pieces paired with fresh Rumali Roti, rich gravy, and salad.' }
+        ],
+        'sides-drinks': [
+            { name: 'Rumali Roti', protein: 'Fresh Bread', desc: 'Soft, thin, hand-tossed flatbread, hot off the tawa.' },
+            { name: 'Sweet Lassi', protein: 'Beverage', desc: 'Chilled thick-churned sweet yogurt drink.' },
+            { name: 'Salty Lassi', protein: 'Beverage', desc: 'Traditional refreshing salted yogurt drink.' },
+            { name: 'Butter Milk', protein: 'Beverage', desc: 'Cool spiced buttermilk infused with roasted cumin and fresh coriander.' }
         ]
     };
 
@@ -149,7 +157,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="quick-dish-item">
                 <div class="quick-dish-head">
                     <strong>${item.name}</strong>
-                    <span class="quick-dish-protein">${item.protein}</span>
+                    ${item.protein ? `<span class="quick-dish-protein">${item.protein}</span>` : ''}
                 </div>
                 <p>${item.desc}</p>
             </div>
@@ -183,41 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ---------------------------------------------------------
-    // 6. Full Menu Modal
-    // ---------------------------------------------------------
-    const menuModal = document.getElementById('full-menu-modal');
-    const openMenuBtn = document.getElementById('open-menu-modal');
-    const mobileOpenMenuBtn = document.getElementById('mobile-open-menu');
-    const closeMenuBtn = document.getElementById('close-menu-modal');
-
-    const openModal = () => {
-        if (!menuModal) return;
-        menuModal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-    };
-
-    const closeModal = () => {
-        if (!menuModal) return;
-        menuModal.classList.remove('active');
-        document.body.style.overflow = '';
-    };
-
-    if (openMenuBtn) openMenuBtn.addEventListener('click', openModal);
-    if (mobileOpenMenuBtn) mobileOpenMenuBtn.addEventListener('click', openModal);
-    if (closeMenuBtn) closeMenuBtn.addEventListener('click', closeModal);
-
-    if (menuModal) {
-        menuModal.addEventListener('click', (e) => {
-            if (e.target === menuModal) closeModal();
-        });
-    }
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeModal();
-    });
-
-    // ---------------------------------------------------------
-    // 7. Placeholder Toast Notices (Contact / Franchise / IG)
+    // 6. Placeholder Toast Notices (Contact / Franchise / IG)
     // ---------------------------------------------------------
     const toast = document.getElementById('toast-notice');
     let toastTimer = null;
